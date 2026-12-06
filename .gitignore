@@ -1,0 +1,28 @@
+# Model weights (too large for GitHub: 100 MB per-file limit)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Datasets
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

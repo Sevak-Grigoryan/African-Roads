@@ -1,0 +1,7 @@
+Position diagnostic (validation)
+  buffer 0.5 m -> F1 0.3133 (P 0.326 R 0.301)
+  buffer 1.0 m -> F1 0.5255 (P 0.547 R 0.506)
+  buffer 2.0 m -> F1 0.7128 (P 0.741 R 0.687)
+  buffer 3.0 m -> F1 0.7904 (P 0.820 R 0.763)
+  buffer 5.0 m -> F1 0.8425 (P 0.871 R 0.816)
+  true centreline -> nearest predicted line: median 0.91 m | 25% 0.41 | 75% 2.24 | 90% 10.47 m | within 1 m 53.3%, 2 m 72.4%, 3 m 80.4%

@@ -1,0 +1,30 @@
+Model: samroad_vitb (epoch 19, blend a=1.0)
+Validation tiles: 724 | post-processing: {"blend": 1.0, "median": 0, "thr": 0.65, "hole_area": 40, "min_area": 30, "spur_len": 8, "min_len": 10, "bridge_radius": 10, "bridge_angle": 45, "border_snap": 8, "simplify": 0.75, "junction_thr": 0.3}
+==================================================================
+CENTRELINE (1 m buffer)   F1 0.5255 | precision 0.5470 | recall 0.5056
+LOCAL APLS 0.6519 | local score (0.5 F1 + 0.3 APLS) / 0.8 = 0.5729
+==================================================================
+
+PIXEL-LEVEL classification report (road mask at 256 px)
+
+                precision   recall  f1-score      support
+    background     0.9840   0.9795    0.9817   45,702,356
+          road     0.5201   0.5830    0.5498    1,745,708
+
+      accuracy                        0.9649   47,448,064
+     macro avg     0.7521   0.7812    0.7658   47,448,064
+  weighted avg     0.9669   0.9649    0.9658   47,448,064
+
+Pixel confusion matrix [[TN, FP], [FN, TP]]: [[44763368, 938988], [727909, 1017799]]
+
+TILE-LEVEL classification report (does the tile contain a road?)
+
+                precision   recall  f1-score      support
+       no road     0.7273   0.8521    0.7847          169
+          road     0.9525   0.9027    0.9269          555
+
+      accuracy                        0.8909          724
+     macro avg     0.8399   0.8774    0.8558          724
+  weighted avg     0.8999   0.8909    0.8937          724
+
+Tile confusion matrix [[TN, FP], [FN, TP]]: [[144, 25], [54, 501]]

@@ -1,0 +1,21 @@
+Validation centreline F1 (1 m): 0.5255 | with a 3 m buffer: 0.7904
+
+group                             tiles  false-pos. length  missed length  F1 if perfect
+false road                           25               6.3%           0.0%         0.5328
+missed                               54               0.0%          10.3%         0.5636
+road (all)                          501              93.7%          89.7%         0.9608
+road, worst 10% by lost length       50              26.1%          25.2%         0.6499
+empty (both empty)                  144               0.0%           0.0%         0.5255
+
+road tiles: 501 | F1 at 1 m >= 0.7: 162 | F1 < 0.5 at 1 m but >= 0.8 at 3 m (shifted): 75 | F1 < 0.5 even at 3 m (different roads): 56
+
+resolution                tiles  F1 (1 m)
+0.248 m/px                   13    0.4910
+0.295 m/px                  701    0.5236
+0.299 m/px                   10    0.6350
+
+OSM road length in tile   tiles  F1 (1 m)
+2-73 m                      126    0.4397
+73-105 m                    126    0.5706
+105-145 m                   126    0.5710
+145-332 m                   126    0.5526
